@@ -1,0 +1,867 @@
+p_id,sitc_section,sitc_product_name_short_en
+0,0,Food
+1,1,Beverages
+2,2,Crude materials
+3,3,Fuels
+4,4,Vegetable oils
+5,5,Chemicals
+6,6,Material manufacturers
+7,7,Machinery and vehicles
+8,8,Other manufacturers
+9,9,Unspecified
+100,0,Live animals chiefly for food
+101,1,Meat and preparations
+102,2,Dairy products and birds' eggs
+103,3,"Fish, crustacean and molluscs, and preparations thereof"
+104,4,Cereals and cereal preparations
+105,5,Vegetables and fruit
+106,6,"Sugar, sugar preparations and honey"
+107,7,"Coffee, tea, cocoa, spices, and manufactures thereof"
+108,8,Feeding stuff for animals (not including unmilled cereals)
+109,9,Miscellaneous edible products and preparations
+110,1,Beverages
+111,1,Tobacco and tobacco manufactures
+112,2,"Hides, skins and furskins, raw"
+113,2,Oil seeds and oleaginous fruit
+114,2,Crude rubber (including synthetic and reclaimed)
+115,2,Cork and wood
+116,2,Pulp and waste paper
+117,2,Textile fibres (not wool tops) and their wastes (not in yarn)
+118,2,Crude fertilizer and crude minerals
+119,2,Metalliferous ores and metal scrap
+120,2,"Crude animal and vegetable materials, nes"
+121,3,"Coal, coke and briquettes"
+122,3,"Petroleum, petroleum products and related materials"
+123,3,"Gas, natural and manufactured"
+124,3,Electric current
+125,4,Animal oils and fats
+126,4,Fixed vegetable oils and fats
+127,4,"Animal and vegetable oils and fats, processed, and waxes"
+128,5,Organic chemicals
+129,5,Inorganic chemicals
+130,5,"Dyeing, tanning and colouring materials"
+131,5,Medicinal and pharmaceutical products
+132,5,Oils and perfume materials; toilet and cleansing preparations
+133,5,"Fertilizers, manufactured"
+134,5,Explosives and pyrotechnic products
+135,5,"Artificial resins and plastic materials, and cellulose esters etc"
+136,5,"Chemical materials and products, nes"
+137,6,"Leather, leather manufactures, nes, and dressed furskins"
+138,6,"Rubber manufactures, nes"
+139,6,"Cork and wood, cork manufactures"
+140,6,"Paper, paperboard, and articles of pulp, of paper or of paperboard"
+141,6,"Textile yarn, fabrics, made-up articles, nes, and related products"
+142,6,"Non-metallic mineral manufactures, nes"
+143,6,Iron and steel
+144,6,Non-ferrous metals
+145,6,"Manufactures of metals, nes"
+146,7,Power generating machinery and equipment
+147,7,Machinery specialized for particular industries
+148,7,Metalworking machinery
+149,7,"General industrial machinery and equipment, nes, and parts of, nes"
+150,7,Office machines and automatic data processing equipment
+151,7,"Telecommunications, sound recording and reproducing equipment"
+152,7,"Electric machinery, apparatus and appliances, nes, and parts, nes"
+153,7,Road vehicles
+154,7,Other transport equipment
+155,8,"Sanitary, plumbing, heating, lighting fixtures and fittings, nes"
+156,8,Furniture and parts thereof
+157,8,"Travel goods, handbags and similar containers"
+158,8,Articles of apparel and clothing accessories
+159,8,Footwear
+160,8,"Professional, scientific, controlling instruments, apparatus, nes"
+161,8,"Photographic equipment and supplies, optical goods; watches, etc"
+162,8,"Miscellaneous manufactured articles, nes"
+163,9,Postal packages not classified according to kind
+164,9,"Special transactions, commodity not classified according to class"
+165,9,"Animals, live, nes, (including zoo animals, pets, insects, etc)"
+166,9,"Armoured fighting vehicles, war firearms, ammunition, parts, nes"
+167,9,"Coin (other than gold coin), not being legal tender"
+168,9,"Gold, non-monetary (excluding gold ores and concentrates)"
+650,1,"Animals of the bovine species (including buffaloes), live"
+651,1,"Sheep and goats, live"
+652,1,"Swine, live"
+653,1,"Poultry, live"
+654,1,"Equine species, live"
+655,1,"Live animals of a kind mainly used for human food, nes"
+656,1,"Bovine meat, fresh, chilled or frozen"
+657,1,"Meat of sheep and goats, fresh, chilled or frozen"
+658,1,"Pig meat fresh, chilled or frozen"
+659,1,"Poultry, dead and edible offal, fresh, chilled or frozen"
+660,1,"Meat of horses, asses, mules and hinnies, fresh, chilled or frozen"
+661,1,"Edible offal of headings 0011-5 and 0015, fresh, chilled or frozen"
+662,1,"Other fresh, chilled or frozen meat or edible meat offal"
+663,1,"Bacon, ham, other dried, salted or smoked meat of domestic swine"
+664,1,"Meat and edible meat offal, nes, in brine, dried, salted or smoked"
+665,1,Meat extracts and juices; fish extracts
+666,1,"Sausages and the like, of meat, meat offal or animal blood"
+667,1,Other prepared or preserved meat or meat offal
+668,2,"Milk and cream fresh, not concentrated or sweetened"
+669,2,"Milk and cream, preserved, concentrated or sweetened"
+670,2,Butter
+671,2,Cheese and curd
+672,2,"Eggs, birds', and egg yolks, fresh, dried or preserved, in shell"
+673,2,"Eggs, birds', egg yolks, fresh, dried or preserved, not in shell"
+674,3,"Fish, fresh or chilled, excluding fillet"
+675,3,"Fish, frozen, excluding fillets"
+676,3,"Fish fillets, fresh or chilled"
+677,3,"Fish fillets, frozen"
+678,3,"Fish, dried, salted or in brine; smoked fish"
+679,3,"Crustaceans and molluscs, fresh, chilled, frozen, salted, etc"
+680,3,"Fish, prepared or preserved, nes"
+681,3,"Crustaceans and molluscs, prepared or prepared, nes"
+682,4,"Durum wheat, unmilled"
+683,4,"Other wheat and meslin, unmilled"
+684,4,"Rice in the husk or husked, but not farther prepared"
+685,4,"Rice, semi-milled or wholly milled"
+686,4,"Barley, unmilled"
+687,4,"Maize, unmilled"
+688,4,"Rye, unmilled"
+689,4,"Oats, unmilled"
+690,4,"Buckwheat, millet, etc, and other cereals, unmilled, nes"
+691,4,Meal and flour of wheat and flour of meslin
+692,4,Other cereal meals and flour
+693,4,"Cereal grains, worked or prepared, not elsewhere specified"
+694,4,"Malt, roasted or not, including flour"
+695,4,"Macaroni, spaghetti and similar products"
+696,4,Bakery products
+697,4,Malt extract; cereals preparations with less 50% of cocoa
+698,5,"Potatoes, fresh or chilled, excluding sweet potatoes"
+699,5,"Beans, peas, other leguminous vegetables, dried, shelled"
+700,5,"Tomatoes, fresh or chilled"
+701,5,Other fresh or chilled vegetables
+702,5,"Vegetables, frozen or in temporary preservative"
+703,5,"Vegetable products roots and tubers, nes, fresh, dried"
+704,5,"Vegetables (excluding leguminous), dried, evaporated, etc"
+705,5,"Flour, meals and flakes of potatoes, fruit and vegetables, nes"
+706,5,"Vegetables, prepared or preserved, nes"
+707,5,"Oranges, mandarins, etc, fresh or dried"
+708,5,"Other citrus fruits, fresh or dried"
+709,5,"Banana, plantain, fresh or dried"
+710,5,"Apples, fresh"
+711,5,"Grapes, fresh or dried"
+712,5,"Figs, fresh or dried"
+713,5,"Nuts edible, fresh or dried"
+714,5,"Fruit, fresh or dried, nes"
+715,5,"Fruit, fruit-peel and parts of plants, preserved by sugar"
+716,5,"Jams, jellies, marmalades, etc, as cooked preparations"
+717,5,Fruit or vegetable juices
+718,5,"Fruit, temporarily preserved"
+719,5,"Fruit prepared or preserved, nes"
+720,6,"Sugars, beet and cane, raw, solid"
+721,6,Refined sugar etc
+722,6,Molasses
+723,6,Natural honey
+724,6,Sugars and syrups nes; artificial honey; caramel
+725,6,"Sugar confectionery and preparations, non-chocolate"
+726,7,"Coffee green, roasted; coffee substitutes containing coffee"
+727,7,"Coffee extracts, essences or concentrates"
+728,7,"Cocoa beans, raw, roasted"
+729,7,"Cocoa powder, unsweetened"
+730,7,Cocoa butter and paste
+731,7,"Chocolate and other preparations containing cocoa, nes"
+732,7,Tea
+733,7,Mate
+734,7,"Pepper of ""piper""; pimento of ""capsicum or pimenta"""
+735,7,"Spices, except pepper and pimento"
+736,8,"Hay and fodder, green or dry"
+737,8,"Bran, sharps and other residues derives of cereals"
+738,8,Oilcake and other residues (except dregs)
+739,8,"Flours and meals, of meat, fish,etc, unfit for human; greaves"
+740,8,"Food waste and prepared animal feed, nes"
+741,9,"Lard, pig and poultry fat, rendered or solvent-extracted"
+742,9,"Margarine, imitation lard and other prepared edible fats, nes"
+743,9,"Edible products and preparations, nes"
+744,1,"Non-alcoholic beverages, nes"
+745,1,Wine of fresh grapes etc
+746,1,"Other fermented beverages, nes (cider, perry, mead, etc)"
+747,1,"Beer made from malt (including ale, stout and porter)"
+748,1,"Distilled alcoholic beverages, nes"
+749,1,"Tobacco, not stripped"
+750,1,"Tobacco, wholly or partly stripped"
+751,1,Tobacco refuse
+752,1,"Cigars, cheroots: cigarillos"
+753,1,Cigarettes
+754,1,"Tobacco, manufactured; tobacco extract and essences"
+755,2,"Bovine and equine hides, raw, whether or not split"
+756,2,"Calf skins, raw, whether or not split"
+757,2,"Goat and kid skins, raw, whether or not split"
+758,2,"Sheep and lamb skin with the wool on, raw, whether or not split"
+759,2,"Sheep and lamb skin without the wool, raw, whether or not split"
+760,2,"Hides and skins, nes; waste and used leather"
+761,2,"Furskins, raw"
+762,2,"Groundnuts, green"
+763,2,Soya beans
+764,2,Cotton seeds
+765,2,Sunflower seeds
+766,2,Sesame seeds
+767,2,Rape and colza seeds
+768,2,Copra
+769,2,Palm nuts and kernels
+770,2,Linseed
+771,2,Castor oil seeds
+772,2,"Oil seeds and oleaginous fruits, nes"
+773,2,"Flour or meals of oil seeds or oleaginous fruit, non-defatted"
+774,2,Natural rubber latex; natural rubber and gums
+775,2,"Synthetic rubber, latex; factice derived from oils"
+776,2,"Reclaimed rubber, waste, scrap of unhardened rubber"
+777,2,"Cork, natural, raw and waste"
+778,2,Fuel wood and wood charcoal
+779,2,Pulpwood (including chips and wood waste)
+780,2,"Sawlogs and veneer logs, of coniferous species"
+781,2,"Sawlogs and veneer logs, of non-coniferous species"
+782,2,"Pitprops, poles, piling, post and other wood in the rough, nes"
+783,2,Railway or tramway sleepers (ties) of wood
+784,2,"Wood of coniferous species, sawn, planed, tongued, grooved, etc"
+785,2,"Wood, non-coniferous species, sawn, planed, tongued, grooved, etc"
+786,2,"Waste paper and paperboard, etc"
+787,2,Mechanical wood pulp
+788,2,"Chemical wood pulp, dissolving grades"
+789,2,"Chemical wood pulp, soda or sulphate"
+790,2,"Chemical wood pulp, sulphite"
+791,2,Other cellulosic pulps
+792,2,Raw silk (not thrown)
+793,2,Silk worm cocoons and silk waste
+794,2,"Raw cotton, excluding linters, not carded or combed"
+795,2,Cotton linters
+796,2,"Cotton waste, not carded or combed"
+797,2,"Cotton, carded or combed"
+798,2,"Jute, other textile bast fibres, nes, raw, processed but not spun"
+799,2,"Flax and ramie, flax tow, ramie noils, and waste"
+800,2,"True hemp, raw or processed but not spun, its tow and waste"
+801,2,"Sisal, agave fibres, raw or processed but not spun, and waste"
+802,2,"Manila hemp, raw or processed but not spun, its tow and waste"
+803,2,"Vegetable textile fibres, nes, and waste"
+804,2,"Discontinuous synthetic fibres, not carded or combed"
+805,2,Continuous filament tow for synthetic (discontinuous) fibres
+806,2,"Discontinuous synthetic fibres, carded or combed"
+807,2,Regenerated fibre suitable for spinning
+808,2,"Waste of man-made fibres, not carded or combed"
+809,2,Wool greasy or fleece-washed of sheep or lambs
+810,2,"Wool degreased, uncombed of sheep or lambs"
+811,2,"Fine animal hair, not carded or combed"
+812,2,"Horsehair and other coarse animal hair, not carded or combed"
+813,2,"Waste of sheep's or lambs' wool, or of other animal hair, nes"
+814,2,"Sheep's or lambs' wool, or of other animal hair, carded or combed"
+815,2,Old clothing and other old textile articles; rags
+816,2,"Animal or vegetable fertilizer, crude"
+817,2,Natural sodium nitrate
+818,2,"Natural calcium phosphates, natural aluminium, etc"
+819,2,"Potassium salts, natural, crude"
+820,2,"Building and monumental (dimension) stone, roughly squared, split"
+821,2,"Gypsum, plasters, limestone flux and calcareous stone"
+822,2,"Sands, excluding metal-bearing sands"
+823,2,"Pebbles, gravel, crushed or broken stone, etc"
+824,2,"Sulphur (other than sublimed, precipitated or colloidal)"
+825,2,"Iron pyrites, unroasted"
+826,2,Industrial diamonds
+827,2,Other natural abrasives
+828,2,"Clay and other refractory minerals, nes"
+829,2,Common salt; pure sodium chloride; salt liquors; sea water
+830,2,Asbestos
+831,2,"Quartz, mica, felspar, fluorspar, cryolite and chiolite"
+832,2,"Slag, scalings, dross and similar waste, nes"
+833,2,"Minerals, crude, nes"
+834,2,Roasted iron pyrites
+835,2,"Iron ore and concentrates, not agglomerated"
+836,2,Iron ore agglomerates
+837,2,Waste and scrap metal of iron or steel
+838,2,Ores and concentrates of uranium and thorium
+839,2,Copper ore and concentrates; copper matte; cement copper
+840,2,"Nickel ores and concentrates; nickel mattes, etc"
+841,2,Aluminium ores and concentrates (including alumina)
+842,2,Lead ores and concentrates
+843,2,Zinc ores and concentrates
+844,2,Tin ores and concentrates
+845,2,Manganese ore and concentrates
+846,2,Ores and concentrates of other non-ferrous base metals
+847,2,"Ash and residues, nes"
+848,2,"Other non-ferrous base metal waste and scrap, nes"
+849,2,"Ores and concentrates of precious metals, waste, scrap"
+850,2,"Bones, ivory, horns, coral, shells and similar products"
+851,2,"Other materials of animal origin, nes"
+852,2,"Natural gums, resins, lacs and balsams"
+853,2,Vegetable plaiting materials
+854,2,Plants and parts of trees used in perfumery; in pharmacy; etc
+855,2,"Seeds, fruits and spores, nes, for planting"
+856,2,"Live plants, bulbs, etc"
+857,2,Cut flowers and foliage
+858,2,"Other materials of vegetable origin, nes"
+859,3,"Anthracite, not agglomerated"
+860,3,"Other coal, not agglomerated"
+861,3,"Lignite, not agglomerated"
+862,3,"Peat, not agglomerated"
+863,3,"Briquettes, ovoids, from coal, lignite or peat"
+864,3,"Coke and semi-coke of coal, of lignite or peat; retort carbon"
+865,3,Crude petroleum and oils obtained from bituminous materials
+866,3,"Petroleum products, refined"
+867,3,Gasoline and other light oils
+868,3,Kerosene and other medium oils
+869,3,Gas oils
+870,3,"Fuel oils, nes"
+871,3,"Lubricating petroleum oils, and preparations, nes"
+872,3,Petroleum jelly and mineral waxes
+873,3,Mineral tars and products
+874,3,"Mineral tar pitch, pitch coke"
+875,3,"Petroleum bitumen, petroleum coke and bituminous mixtures, nes"
+876,3,"Petroleum gases and other gaseous hydrocarbons, nes, liquefied"
+877,3,"Petroleum gases, nes, in gaseous state"
+878,3,"Coal gas, water gas and similar gases"
+879,3,Electric current
+880,4,Fat and oils of fish and marine mammals
+881,4,"Animals oils, fats and greases, nes"
+882,4,Soya bean oil
+883,4,Cotton seed oil
+884,4,Groundnut (peanut) oil
+885,4,Olive oil
+886,4,Sunflower seed oil
+887,4,"Other fixed vegetable oils, soft"
+888,4,Linseed oil
+889,4,Palm oil
+890,4,Coconut (copra) oil
+891,4,Palm kernel oil
+892,4,Castor oil
+893,4,"Fixed vegetable oils, nes"
+894,4,Processed animal and vegetable oils
+895,4,Hydrogenated animal or vegetable oils and fats
+896,4,"Fatty acids, acid oils, and residues; degras"
+897,4,Waxes of animal or vegetable origin
+898,5,Acyclic hydrocarbons
+899,5,Cyclic hydrocarbons
+900,5,Halogenated derivatives of hydrocarbons
+901,5,"Hydrocarbons derivatives, nonhaloganeted"
+902,5,"Acyclic alcohols, and their derivatives"
+903,5,"Cyclic alcohols, and their derivatives"
+904,5,"Phenols and phenol-alcohols, and their derivatives"
+905,5,Monocarboxylic acids and their derivatives
+906,5,Polycarboxylic acids and their derivatives
+907,5,"Oxygen-function acids, and their derivatives"
+908,5,Amine-function compounds
+909,5,Oxygen-function amino-compounds
+910,5,Amide-function compounds; excluding urea
+911,5,Other nitrogen-function compounds
+912,5,Organo-sulphur compounds
+913,5,Other organo-inorganic compounds
+914,5,Heterocyclic compound; nucleic acids
+915,5,"Sulphonamides, sultones and sultams"
+916,5,"Ethers, epoxides, acetals"
+917,5,"Aldehyde, ketone and quinone-function compounds"
+918,5,"Inorganic esters, their salts and derivatives"
+919,5,"Organic chemicals, nes"
+920,5,Chemical elements
+921,5,Inorganic acids and oxygen compounds of non-metals
+922,5,Halogen and sulphur compounds of non-metals
+923,5,"Metallic oxides of zinc, iron, lead, chromium etc"
+924,5,"Inorganic bases and metallic oxides, hydroxides and peroxides"
+925,5,Metallic salts and peroxysalts of inorganic acids
+926,5,Metallic salts and peroxysalts of inorganic acids
+927,5,Salts of metallic acids; compounds of precious metals
+928,5,"Inorganic chemical products, nes"
+929,5,"Radio-active chemical elements, isotopes etc"
+930,5,Other radio-active and associated materials
+931,5,"Synthetic organic dyestuffs, etc, natural indigo and colour lakes"
+932,5,"Synthetic organic luminophores, indigo, lakes"
+933,5,"Dyeing, tanning extracts, tannins and their derivatives"
+934,5,Synthetic tanning substances; tanning preparations
+935,5,Other colouring matter; inorganic products use as luminophores
+936,5,Printing inks
+937,5,Varnishes and lacquers; distempers etc
+938,5,"Glazes, driers, putty etc"
+939,5,Provitamins and vitamins
+940,5,"Antibiotics, not put up as medicaments"
+941,5,"Vegetable alkaloids and derivatives, not put up as medicaments"
+942,5,"Hormones, natural, or reproduce by synthesis, in bulk"
+943,5,"Glycosides, glands, antisera, vaccines and similar products"
+944,5,Medicaments (including veterinary medicaments)
+945,5,"Pharmaceutical goods, other than medicaments"
+946,5,"Essential oil, resinoid, etc"
+947,5,"Mixtures of odoriferous substances, used in perfumery, food etc"
+948,5,"Perfumery, cosmetics, toilet preparations, etc"
+949,5,"Soaps, organic products and preparations for use as soap"
+950,5,"Organic surface-active agents, nes"
+951,5,"Polishes and creams, for furniture, floors, footwear, metals etc"
+952,5,"Mineral or chemical fertilizers, nitrogenous"
+953,5,"Mineral or chemical fertilizers, phosphatic"
+954,5,"Mineral or chemical fertilizer, potassic"
+955,5,"Fertilizers, nes"
+956,5,Propellent powders and other prepared explosives
+957,5,"Fuses, caps, igniters, detonators"
+958,5,Pyrotechnic articles
+959,5,Phenoplasts
+960,5,Aminoplasts
+961,5,Alkyds and other polyesters
+962,5,Polyamides
+963,5,Polyurethanes
+964,5,Epoxide resins
+965,5,Silicones
+966,5,"Ion exchangers of the condensation, polycondensation etc"
+967,5,"Other condensation, polycodensation or polyaddition products"
+968,5,Polyethylene
+969,5,Polypropylene
+970,5,Polystyrene and its copolymers
+971,5,Polyvinyl chloride
+972,5,Copolymers of vinyl chloride and vinyl acetate
+973,5,Acrylic and methaacrylic polymers; acrylo-methacrylic copolymers
+974,5,Polyvinyl acetate
+975,5,Ion exchangers of the polymerization or copolymerization type
+976,5,Other polymerization and copolymarization products
+977,5,Regenerated cellulose
+978,5,Cellulose nitrates
+979,5,Cellulose acetates
+980,5,Other chemical derivatives of cellulose; vulcanized fibre
+981,5,Modified natural resins etc; derivatives of natural rubber
+982,5,"Other artificial plastic materials, nes"
+983,5,"Insecticides, for sale by retail or as preparations"
+984,5,"Fungicides, for sale by retail or as preparation"
+985,5,"Herbicides, for sale by retail or as preparation"
+986,5,"Disinfectants, etc, for sale by retail or as preparation"
+987,5,"Starches, insulin and wheat gluten"
+988,5,Albuminoid substances; glues
+989,5,Woods and resin-based chemical products
+990,5,"Anti-knock preparation, anti-corrosive; viscosity improvers; etc"
+991,5,"Organic chemical products, nes"
+992,5,"Chemical products and preparations, nes"
+993,6,"Composition leather, in slabs, sheets or rolls"
+994,6,Calf leather
+995,6,Leather of other bovine cattle and equine leather
+996,6,Sheep and lamb skin leather
+997,6,Leather of other hides or skins
+998,6,"Leather, specially dressed or finished, nes"
+999,6,"Articles of leather use in machinery or mechanical appliances, etc"
+1000,6,"Saddlery and harness, of any material, for any kind of animal"
+1001,6,Parts of footwear of any material except metal and asbestos
+1002,6,Other articles of leather or of composition leather
+1003,6,"Furskins, tanned or dressed; pieces of furskin, tanned or dressed"
+1004,6,Materials of rubber
+1005,6,"Tires, pneumatic, new, for motor cars"
+1006,6,"Tires, pneumatic, new, for buses and lorries"
+1007,6,"Tires, pneumatic, new, for aircraft"
+1008,6,"Tires, pneumatic, new, for motorcycles and bicycles"
+1009,6,"Other tires, tire cases, tire flaps and inner tubes, etc"
+1010,6,"Hygienic, pharmaceutical articles of unhardened vulcanized rubber"
+1011,6,"Transmission, conveyor or elevator belts, of vulcanized rubber"
+1012,6,"Other articles of rubber, nes"
+1013,6,Cork manufactures
+1014,6,"Wood sawn lengthwise, veneer sheets etc, up to 5 mm in thickness"
+1015,6,Plywood consisting solely of sheets of wood
+1016,6,Improved wood and reconstituted wood
+1017,6,"Wood-based panels, nes"
+1018,6,"Wood, simply shaped, nes"
+1019,6,"Wood packing cases, boxes, cases, crates, etc, complete"
+1020,6,"Casks, barrels; other coopers products and parts, including staves"
+1021,6,Builders` carpentry and joinery (including prefabricated)
+1022,6,Manufactures of wood for domestic or decorative use
+1023,6,"Manufactured articles of wood, nes"
+1024,6,Newsprint
+1025,6,"Printing paper and writing paper, in rolls or sheets"
+1026,6,"Kraft paper and paperboard, in rolls or sheets"
+1027,6,"Paper and paperboard, in rolls or sheets, nes"
+1028,6,Fibre building board of wood or other vegetable material
+1029,6,"Paper and paperboard, creped, crinkled, etc, in rolls or sheets"
+1030,6,"Paper and paperboard, coated, impregnated, etc, in rolls or sheets"
+1031,6,"Converted paper and paperboard, nes"
+1032,6,"Packing containers, box files, etc, of paper, used in offices"
+1033,6,Correspondence stationary
+1034,6,"Registers, exercise books, file and book covers, etc, of paper"
+1035,6,"Paper and paperboard cut to size or shape, nes"
+1036,6,"Articles of paper pulp, paper, paperboard or cellulose wadding, nes"
+1037,6,Silk yarn and spun from noil or waste; silkworm gut
+1038,6,Yarn of wool or animal hair (including wool tops)
+1039,6,Cotton yarn
+1040,6,"Yarn 85% of synthetic fibres, not for retail; monofil, strip, etc"
+1041,6,"Yarn containing 85% or more of synthetic fibres, put up for retail"
+1042,6,Yarn containing less than 85% of discontinuous synthetic fibres
+1043,6,"Yarn of regenerated fibres, not for retail, monofil, strip, etc"
+1044,6,"Yarn of regenerated fibres, put up for retail sale"
+1045,6,"Yarn of textile fibres, nes"
+1046,6,"Cotton fabrics, woven, unbleached, not mercerized"
+1047,6,"Cotton fabrics, woven, bleached, dyed, etc, or otherwise finished"
+1048,6,"Fabrics, woven, of continuous synthetic textile materials"
+1049,6,"Fabrics, woven, 85% plus of discontinuous synthetic fibres"
+1050,6,"Fabrics, woven, less 85% of discontinuous synthetic fibres"
+1051,6,"Fabric, woven of continuous regenerated textile materials"
+1052,6,"Fabrics, woven, 85% plus of discontinuous regenerated fibres"
+1053,6,"Fabrics, woven, less 85% of discontinuous regenerated fibres"
+1054,6,"Pile and chenille fabrics, woven, of man-made fibres"
+1055,6,"Fabrics, woven, of silk, of noil or other waste silk"
+1056,6,"Fabrics, woven, 85% plus of sheep's or lambs' wool or of fine hair"
+1057,6,"Fabrics, woven, of sheep's or lambs' wool or of fine hair, nes"
+1058,6,"Fabrics, woven, of flax or of ramie"
+1059,6,"Fabrics, woven of jute or other textile bast fibres of heading 2640"
+1060,6,"Fabrics of glass fibre (including narrow, pile fabrics, lace, etc)"
+1061,6,"Fabrics, woven, nes"
+1062,6,"Knitted etc, not elastic nor rubberized, of synthetic fibres"
+1063,6,"Knitted, not elastic nor rubberized, of fibres other than synthetic"
+1064,6,"Knitted or crocheted fabrics, elastic or rubberized"
+1065,6,"Tulle, lace, embroidery, ribbons, trimmings and other small wares"
+1066,6,"Felt, articles of felt, nes, whether or not impregnated or coated"
+1067,6,"Bonded fibre fabrics, etc, whether or not impregnated or coated"
+1068,6,"Coated or impregnated textile fabrics and products, nes"
+1069,6,Elastic fabrics and trimming (not knitted or crocheted)
+1070,6,"Twine, cordage, ropes and cables and manufactures thereof"
+1071,6,"Hat shapes, hat-forms, hat bodies and hoods"
+1072,6,"Wadding, wicks and textiles fabrics for use in machinery or plant"
+1073,6,Special products of textile materials
+1074,6,"Bags, sacks of textile materials, for the packing of goods"
+1075,6,"Tarpaulins, sails, tents, camping goods, etc, of textile fabrics"
+1076,6,"Travelling rugs, blankets (non electric), not knitted or crocheted"
+1077,6,"Linens and furnishing articles of textile, not knitted or crocheted"
+1078,6,"Other made-up articles of textile materials, nes"
+1079,6,Linoleum and similar floor covering
+1080,6,"Carpets, carpeting and rugs, knotted"
+1081,6,"Kelem, Schumacks and Karamanie rugs and the like"
+1082,6,"Carpets, rugs, mats, of wool or fine animal hair"
+1083,6,"Carpets, rugs, mats, of man-made textile materials, nes"
+1084,6,"Carpets, rugs, mats, of other textile materials, nes"
+1085,6,"Plaits, plaited products for all uses; straw envelopes for bottles"
+1086,6,"Lime, quick, slaked and hydraulic (no calcium oxide or hydroxide)"
+1087,6,Cement
+1088,6,"Building and monumental stone, worked, and articles thereof"
+1089,6,"Construction materials, of asbestos-cement or fibre-cements, etc"
+1090,6,Refractory bricks and other refractory construction materials
+1091,6,"Non-refractory ceramic bricks, tiles, pipes and similar products"
+1092,6,"Hand polishing stone, grindstones, grinding wheels, etc"
+1093,6,"Abrasive power or grain, on a base of woven fabrics"
+1094,6,"Manufactures of mineral materials, nes (other than ceramic)"
+1095,6,"Wool; expanding or insulating mineral materials, nes"
+1096,6,"Refractory goods, nes"
+1097,6,Manufactures of asbestos; friction materials
+1098,6,"Articles of ceramic materials, nes"
+1099,6,"Glass in the mass, in balls, rods or tubes (nonoptical); waste"
+1100,6,Optical glass and elements of optical glass (unworked)
+1101,6,"Drawn or blown glass (flashed glass), unworked, in rectangles"
+1102,6,"Glass, cast, rolled, etc, surface-ground, but no further worked"
+1103,6,"Cast, rolled glass (flashed or wired), unworked, in rectangles"
+1104,6,"Bricks, tiles, etc of pressed or moulded glass, used in building"
+1105,6,"Safety glass consisting of toughened or laminated glass, cut or not"
+1106,6,"Glass mirror, unframed, framed or backed"
+1107,6,"Glass, nes"
+1108,6,Bottles etc of glass
+1109,6,"Glassware (other than heading 66582), for indoor decoration"
+1110,6,"Articles made of glass, nes"
+1111,6,Porcelain or china house ware
+1112,6,"Articles of domestic or toilet purposes, of other kind of pottery"
+1113,6,"Ornaments, personal articles of porcelain, china, or ceramic, nes"
+1114,6,"Pearls, not mounted, set or strung"
+1115,6,"Diamonds (non-industrial), not mounted or set"
+1116,6,"Precious and semi-precious stones, not mounted, set or strung"
+1117,6,Synthetic or reconstructed precious or semi-precious stones
+1118,6,"Pig iron, cast iron, spiegeleisen, in pigs, blocks, lumps, etc"
+1119,6,"Iron and steel powders, shot or sponge"
+1120,6,Ferro-alloys
+1121,6,"Puddled bars, pilings; ingots, blocks, lumps, etc, of iron or steel"
+1122,6,"Blooms, billets, slabs and sheet bars, of iron or steel"
+1123,6,Iron or steel coils for re-rolling
+1124,6,Wire rod of iron or steel
+1125,6,"Bars, rods (not wire rod), from iron or steel; hollow mining drill"
+1126,6,"Angles, shapes, sections and sheet piling, of iron or steel"
+1127,6,Universal plates of iron or steel
+1128,6,"Sheet, plates, rolled of thickness 4,75mm plus, of iron or steel"
+1129,6,"Sheet, plates, rolled of thickness 3mm to 4,75mm, of iron or steel"
+1130,6,"Sheet, plates, rolled of thickness less 3mm, of iron or steel"
+1131,6,"Tinned sheets, plates of steel (not of high carbon or alloy steel)"
+1132,6,"Other sheet and plates, of iron or steel, worked"
+1133,6,"Hoop and strip of iron or steel, hot-rolled or cold-rolled"
+1134,6,"Rails and railway track construction materials, of iron or steel"
+1135,6,"Iron or steel wire (excluding wire rod), not insulated"
+1136,6,"Tubes and pipes, of cast iron"
+1137,6,"Seamless tubes, pipes; blanks for tubes and pipes, of iron or steel"
+1138,6,"Other tubes and pipes, of iron or steel"
+1139,6,High-pressure hydro-electric conduit of steel
+1140,6,"Tube and pipes fittings, of iron or steel"
+1141,6,"Steel and iron forging and stampings, in the rough state"
+1142,6,"Castings of iron or steel, in rough state"
+1143,6,"Silver, unwrought, unworked, or semi-manufactured"
+1144,6,"Metals of platinum group, unwrought, unworked, or semi-manufactured"
+1145,6,"Copper and copper alloys, refined or not, unwrought"
+1146,6,"Copper and copper alloys, worked"
+1147,6,"Nickel and nickel alloys, unwrought"
+1148,6,"Nickel and nickel alloys, worked"
+1149,6,"Aluminium and aluminium alloys, unwrought"
+1150,6,"Aluminium and aluminium alloys, worked"
+1151,6,"Lead, and lead alloys, unwrought"
+1152,6,"Lead and lead alloys, worked"
+1153,6,"Zinc and zinc alloys, unwrought"
+1154,6,Zinc and zinc alloys worked
+1155,6,"Tin and tin alloys, unwrought"
+1156,6,Tin and tin alloys worked
+1157,6,"Uranium depleted in U235, thorium, and alloys, nes; waste and scrap"
+1158,6,"Tungsten, molybdenum, tantalum, magnesium, unwrought; waste, scrap"
+1159,6,"Base metals, nes and cermets, unwrought (including waste and scrap)"
+1160,6,"Structures and parts of, of iron, steel; plates, rods, and the like"
+1161,6,"Structures and parts of, of aluminium; plates, rods, and the like"
+1162,6,"Iron, steel, aluminium reservoirs, tanks, etc, capacity 300 lt plus"
+1163,6,"Cask, drums, etc, of iron, steel, aluminium, for packing goods"
+1164,6,"Wire, cables, cordage, ropes, plaited bans, sling and the like"
+1165,6,Barbed iron or steel wire: fencing wire
+1166,6,"Gauze, cloth, grill, netting, reinforced fabric and the like"
+1167,6,"Nails, screws, nuts, bolts, rivets, etc, of iron, steel or copper"
+1168,6,"Hand tools, used in agriculture, horticulture or forestry"
+1169,6,Other hand tools
+1170,6,"Interchangeable tools for hand or machine tools (tips, blades, etc)"
+1171,6,Cutlery
+1172,6,"Domestic, non-electric, heating, cooking apparatus, and parts, nes"
+1173,6,"Base metal domestic articles, nes, and parts thereof, nes"
+1174,6,"Base metal indoors sanitary ware, and parts thereof, nes"
+1175,6,"Household appliances, decorative article, etc, of base metal, nes"
+1176,6,"Locksmiths wares, safes, etc, and hardware, nes, of base metal"
+1177,6,"Chain and parts thereof, of iron or steel"
+1178,6,"Pins, needles, etc, of iron, steel; metal fittings for clothing"
+1179,6,"Springs and leaves for springs, of iron, steel or copper"
+1180,6,Miscellaneous articles of base metal
+1181,6,"Articles of iron or steel, nes"
+1182,6,"Articles, nes, of copper, nickel, aluminium, lead, zinc and tin"
+1183,6,"Other base metal manufactures, nes; and of cermets"
+1184,7,Steam and other vapour-generated boilers; super-heated water boiler
+1185,7,Auxiliary plant for boilers of heading 7111; condensers
+1186,7,"Parts, nes of boilers and auxiliary plant of headings 7111 and 7112"
+1187,7,"Steam power units (mobile engines but not steam tractors, etc)"
+1188,7,"Parts, nes of steam power units"
+1189,7,"Internal combustion piston engines, for aircraft, and parts, nes"
+1190,7,"Motor vehicles piston engines, headings: 722; 78; 74411 and 95101"
+1191,7,"Internal combustion piston engines, marine propulsion"
+1192,7,"Internal combustion piston engines, nes"
+1193,7,"Piston engines parts, nes, falling in headings: 7132, 7133 and 7138"
+1194,7,Reaction engines
+1195,7,"Gas turbines, nes"
+1196,7,"Parts, nes of the engines and motors of group 714 and item 71888"
+1197,7,"Motors and generators, direct current"
+1198,7,"Electric motors, generators (not direct current); generating sets"
+1199,7,Rotary converters
+1200,7,"Parts, nes, of rotating electric plant"
+1201,7,"Nuclear reactors, and parts thereof, nes"
+1202,7,"Engines and motors, nes (wind, hot air engines, water wheel, etc)"
+1203,7,"Agricultural and horticultural machinery for soil preparation, etc"
+1204,7,"Harvesting and threshing machines; fodder presses, etc; parts nes"
+1205,7,"Dairy machinery, nes (including milking machines), and parts nes"
+1206,7,"Agricultural machinery and appliances, nes, and parts thereof, nes"
+1207,7,Track-laying tractors
+1208,7,"Wheeled tractors (other than those falling in heading 74411, 7832)"
+1209,7,"Road rollers, mechanically propelled"
+1210,7,"Construction and mining machinery, nes"
+1211,7,"Parts, nes of machinery and equipment of headings 72341 to 72346"
+1212,7,"Sewing machines, furniture, needles etc, and parts thereof, nes"
+1213,7,Machines for extruding man-made textile; other textile machinery
+1214,7,"Weaving, knitting, etc, machines, machines for preparing yarns, etc"
+1215,7,Auxiliary machinery for use with those of headings 72451 to 72453
+1216,7,"Textile machinery, nes for cleaning, cutting, etc, and parts nes"
+1217,7,"Machinery for preparing, tanning, working leather, etc; parts nes"
+1218,7,"Machinery for making, finishing cellulose pulp, paper or paperboard"
+1219,7,"Machinery for making paper pulp, paper, paperboard; cutting machines"
+1220,7,"Parts, nes of the machines falling within heading 725"
+1221,7,"Machinery, accessories for type-setting, for printing blocks, etc"
+1222,7,Printing presses
+1223,7,Other printing machinery; machines for uses ancilliary to printing
+1224,7,"Bookbinding machinery; parts thereof, nes"
+1225,7,"Parts, nes of machines falling within headings 72631, 7264, 7267"
+1226,7,"Machinery for the grain milling industry; working cereals, parts"
+1227,7,"Other food-processing machinery and parts thereof, nes"
+1228,7,"Machine-tools for specialized industries; parts or accessories, nes"
+1229,7,"Other mineral working machinery; and parts thereof, nes"
+1230,7,"Machinery for specialized industries and parts thereof, nes"
+1231,7,Metal cutting machine-tools
+1232,7,Metal forming machine-tool
+1233,7,"Other machines-tools for working metal or metal carbides, nes"
+1234,7,"Work holders, dividing heads for machine-tools, etc; tool holders"
+1235,7,"Parts, nes of and accessories for machine-tools of heading 736"
+1236,7,"Metallurgy and metal foundry equipment, and parts thereof, nes"
+1237,7,"Rolling mills, rolls therefor, and parts, nes of rolling mills"
+1238,7,"Welding, brazing, cutting, etc machines and appliances, parts, nes"
+1239,7,"Gas generators, and parts, nes of gas generators"
+1240,7,"Furnace burners; mechanical stokers, etc, and parts thereof, nes"
+1241,7,"Industrial and laboratory furnaces and ovens, etc, parts, nes"
+1242,7,"Non-domestic refrigerators and refrigerating equipment, parts, nes"
+1243,7,"Air conditioning machines and parts thereof, nes"
+1244,7,"Machinery, plant, laboratory equipment for heating and cooling, nes"
+1245,7,Reciprocating pumps (other than those of heading 74281)
+1246,7,Centrifugal pumps (other than those of heading 74281)
+1247,7,Rotary pumps (other than those of heading 74281)
+1248,7,Other pumps for liquids and liquid elevators
+1249,7,"Parts, nes of pumps and liquids elevators falling in heading 742"
+1250,7,"Air pumps, vacuum pumps and air or gas compressors"
+1251,7,"Parts, nes of the pumps and compressor falling within heading 7431"
+1252,7,"Free-piston generators for gas turbines and parts thereof, nes"
+1253,7,"Fans, blowers and the like, and parts thereof, nes"
+1254,7,Centrifuges
+1255,7,"Filtering and purifying machinery, apparatus for liquids and gases"
+1256,7,"Parts, nes of the machines falling within headings 7435 and 7436"
+1257,7,"Work trucks, of the type use in factories, dock areas, etc"
+1258,7,"Lifting, handling, loading machinery, telphers and conveyors"
+1259,7,"Parts, nes of the machinery falling within heading 7442"
+1260,7,"Power hand tools, pneumatic or non-electric, and parts thereof, nes"
+1261,7,"Other non-electrical machines and parts thereof, nes"
+1262,7,"Ball, roller or needle roller bearings"
+1263,7,"Cocks, valves and similar appliances, for pipes boiler shells, etc"
+1264,7,"Shaft, crank, bearing housing, pulley and pulley blocks, etc"
+1265,7,"Other non-electric parts and accessories of machinery, nes"
+1266,7,Typewriters; cheque-writing machines
+1267,7,"Calculating, accounting, cash registers, ticketing, etc, machines"
+1268,7,"Office machines, nes"
+1269,7,Analogue and hybrid data processing machines
+1270,7,Complete digital data processing machines
+1271,7,Complete digital central processing units; digital processors
+1272,7,"Digital central storage units, separately consigned"
+1273,7,"Peripheral units, including control and adapting units"
+1274,7,"Off-line data processing equipment, nes"
+1275,7,"Parts, nes of and accessories for machines of headings 7511 or 7518"
+1276,7,"Parts, nes of and accessories for machines of headings 7512 and 752"
+1277,7,"Television receivers, colour"
+1278,7,"Television receivers, monochrome"
+1279,7,Radio receivers for motor-vehicles
+1280,7,Portable radio receivers
+1281,7,Other radio receivers
+1282,7,"Gramophones and record players, electric"
+1283,7,"Other sound recording and reproducer, nes; video recorders"
+1284,7,Electrical line telephonic and telegraphic apparatus
+1285,7,Microphones; loud-speakers; audio-frequency electric amplifiers
+1286,7,"Television, radio-broadcasting; transmitters, etc"
+1287,7,"Telecommunications equipment, nes"
+1288,7,"Parts, nes of and accessories for apparatus falling in heading 76"
+1289,7,"Transformers, electrical"
+1290,7,"Other electric power machinery, parts, nes"
+1291,7,"Switches, relays, fuses, etc; switchboards and control panels, nes"
+1292,7,"Printed circuits, and parts thereof, nes"
+1293,7,"Fixed, variable resistors, other than heating resistors, parts, nes"
+1294,7,"Insulated electric wire, cable, bars, etc"
+1295,7,Electrical insulating equipment
+1296,7,Electro-medical equipment
+1297,7,"X-ray apparatus and equipment; accessories; and parts, nes"
+1298,7,"Household laundry equipment, nes"
+1299,7,Domestic refrigerators and freezers
+1300,7,Domestic dishwashing machines
+1301,7,"Electric shavers and hair clippers, parts thereof, nes"
+1302,7,"Domestic electro-mechanical appliances; and parts thereof, nes"
+1303,7,"Electro-thermic appliances, nes"
+1304,7,"Television picture tubes, cathode ray"
+1305,7,Other electronic valves and tubes
+1306,7,"Diodes, transistors, photocells, etc"
+1307,7,Electronic microcircuits
+1308,7,"Crystals, and parts, nes of electronic components of heading 776"
+1309,7,"Batteries and electric accumulators, and parts thereof, nes"
+1310,7,Electric filament lamps and discharge lamps; arc-lamps
+1311,7,"Automotive electrical equipment; and parts thereof, nes"
+1312,7,"Electro-mechanical hand tools, and parts thereof, nes"
+1313,7,"Other electrical machinery and equipment, nes"
+1314,7,Passenger motor vehicles (excluding buses)
+1315,7,Motor vehicles for the transport of goods or materials
+1316,7,Special purpose motor lorries and vans
+1317,7,Public service type passenger motor vehicles
+1318,7,Road tractors for semi-trailers
+1319,7,"Chassis fitted with engines, for vehicles of headings 722, 781-783"
+1320,7,"Bodies, for vehicles of headings 722, 781-783"
+1321,7,"Other parts and accessories, for vehicles of headings 722, 781-783"
+1322,7,"Motorcycles, auto-cycles; side-cars of all kind, etc"
+1323,7,"Cycles, not motorized"
+1324,7,"Invalid carriages; parts, nes of articles of heading 785"
+1325,7,Trailers and transports containers
+1326,7,"Other not mechanically propelled vehicles; and parts, nes"
+1327,7,"Rail locomotives, electric"
+1328,7,Other rail locomotives; tenders
+1329,7,"Mechanically propelled railway, tramway, trolleys, etc"
+1330,7,"Railway, tramway passenger coaches, etc, not mechanically propelled"
+1331,7,"Railway and tramway freight, etc, not mechanically propelled"
+1332,7,"Railway track fixtures, and fittings, etc, parts nes of heading 791"
+1333,7,Helicopters
+1334,7,Aircraft of an unladen weight not exceeding 2000 kg
+1335,7,Aircraft of an unladen weight from 2000 kg to 15000 kg
+1336,7,Aircraft of an unladen weight exceeding 15000 kg
+1337,7,"Aircraft, nes and associated equipment"
+1338,7,"Parts, nes of the aircraft of heading 792"
+1339,7,Warships
+1340,7,"Ships, boats and other vessels"
+1341,7,"Ships, boats and other vessels for breaking up"
+1342,7,"Tugs, special purpose vessels and floating structures"
+1343,8,"Central heating equipment, not electrically heated, parts, nes"
+1344,8,Ceramic plumbing fixtures
+1345,8,"Lighting fixture and fittings, lamps, lanterns, and parts, nes"
+1346,8,"Chairs and other seats; and parts thereof, nes"
+1347,8,"Furniture for medical, surgical, dental or veterinary practice"
+1348,8,"Other furniture and parts thereof, nes"
+1349,8,"Travel goods, handbags etc, of leather, plastics, textile, others"
+1350,8,"Men's and boys' outerwear, textile fabrics not knitted or crocheted; overcoats and other coats"
+1351,8,"Men's and boys' outerwear, textile fabrics not knitted or crocheted; suits"
+1352,8,"Men's and boys' outerwear, textile fabrics not knitted or crocheted; trousers, breeches and the like"
+1353,8,"Men's and boys' outerwear, textile fabrics not knitted or crocheted; jackets, blazers and the like"
+1354,8,"Men's and boys' outerwear, textile fabrics not knitted or crocheted; other outer garments"
+1355,8,"Womens, girls, infants outerwear, textile, not knitted or crocheted; coats and jackets"
+1356,8,"Womens, girls, infants outerwear, textile, not knitted or crocheted; suits and costumes"
+1357,8,"Womens, girls, infants outerwear, textile, not knitted or crocheted; dresses"
+1358,8,"Womens, girls, infants outerwear, textile, not knitted or crocheted; skirts"
+1359,8,"Womens, girls, infants outerwear, textile, not knitted or crocheted; blouses"
+1360,8,"Womens, girls, infants outerwear, textile, not knitted or crocheted; other outer garments of textile fabrics, not knitted, crocheted"
+1361,8,"Under garments of textile fabrics, not knitted or crocheted; mens and boys shirts"
+1362,8,"Under garments of textile fabrics, not knitted or crocheted; mens, boys under garments; other than shirts"
+1363,8,"Under garments of textile fabrics, not knitted or crocheted; womens, girls, infants under garments, textile, not knitted, etc"
+1364,8,"Outerwear knitted or crocheted, not elastic nor rubberized; jerseys, pullovers, slip-overs, cardigans, etc"
+1365,8,"Outerwear knitted or crocheted, not elastic nor rubberized; womens, girls, infants, suits, dresses, etc, knitted, crocheted"
+1366,8,"Outerwear knitted or crocheted, not elastic nor rubberized; other, clothing accessories, non-elastic, knitted or crocheted"
+1367,8,"Under-garments, knitted or crocheted; of wool or fine animal hair, not elastic nor rubberized"
+1368,8,"Under-garments, knitted or crocheted; of cotton, not elastic nor rubberized"
+1369,8,"Under-garments, knitted or crocheted; of synthetic fibres not elastic nor rubberized"
+1370,8,"Under-garments, knitted or crocheted; of other fibres, not elastic nor rubberized"
+1371,8,"Corsets, garters, etc, not knitted or crocheted, elastic or not"
+1372,8,"Clothing accessories, of textile fabrics, not knitted or crocheted"
+1373,8,"Clothing accessories, knitted or crocheted, nes"
+1374,8,"Articles of apparel, clothing accessories of leather"
+1375,8,"Articles of apparel, clothing accessories of plastic or rubber"
+1376,8,Fur clothing (not headgear) and other articles made of furskins
+1377,8,"Headgear and fitting thereof, nes"
+1378,8,Footwear
+1379,8,Optical instruments and apparatus
+1380,8,"Medical instruments and appliances, nes"
+1381,8,"Gas, liquid and electricity supply or production meters; etc"
+1382,8,Counting devices non-electrical; stroboscopes
+1383,8,"Surveying, navigational, compasses, etc, instruments, nonelectrical"
+1384,8,"Drawing, marking-out and mathematical calculating instruments, etc"
+1385,8,"Gas, liquid control instruments and apparatus, non-electrical"
+1386,8,"Nonmechanical or electrical instruments for physical, etc, analysis"
+1387,8,"Measuring, controlling and scientific instruments, nes"
+1388,8,"Electrical measuring, controlling, etc, instruments, apparatus, nes"
+1389,8,"Parts, nes, and accessories of headings 873, 8743, 87454 or 8748"
+1390,8,"Photographic cameras, flashlight apparatus, parts, accessories, nes"
+1391,8,"Cinematographic cameras, projectors, etc, parts, accessories, nes"
+1392,8,"Photographic and cinematographic apparatus and equipment, nes"
+1393,8,Chemical products and flashlight materials for use in photografy
+1394,8,"Photographic film, plates and paper (other than cinematograph film)"
+1395,8,"Cinematograph film, exposed and developed"
+1396,8,Lenses and other optical elements of any material
+1397,8,Spectacles and spectacle frames
+1398,8,"Watches, watch movements and case"
+1399,8,"Clocks, clock movements and parts"
+1400,8,"Printed books, pamphlets, maps and globes"
+1401,8,"Newspapers, journals and periodicals"
+1402,8,"Picture postcards, decalcomanias, etc, printed"
+1403,8,"Printed matter, nes"
+1404,8,"Plastic packing containers, lids, stoppers and other closures"
+1405,8,Plastic sanitary and toilet articles
+1406,8,Personal adornments and ornaments articles of plastic
+1407,8,Articles of electric lighting of plastic
+1408,8,Miscellaneous articles of plastic
+1409,8,"Baby carriages and parts thereof, nes"
+1410,8,"Children's toys, indoor games, etc"
+1411,8,Non-military arms and ammunition therefor
+1412,8,"Other sporting goods and fairground amusements, etc"
+1413,8,"Office and stationary supplies, of base metal"
+1414,8,"Pens, pencils and, fountain pens"
+1415,8,Other office and stationary supplies
+1416,8,"Works of art, collectors' pieces and antiques"
+1417,8,Imitation jewellery
+1418,8,"Precious jewellery, goldsmiths' or silversmiths' wares"
+1419,8,"Other articles of precious metals or rolled precious metals, nes"
+1420,8,"Pianos, other string musical instruments"
+1421,8,"Musical instruments, nes"
+1422,8,"Sound recording tape, discs"
+1423,8,"Parts, nes of and accessories for musical instruments; metronomes"
+1424,8,"Articles and manufacture of carving, moulding materials, nes"
+1425,8,"Candles, matches, combustible products, etc"
+1426,8,"Umbrellas, canes and similar articles and parts thereof"
+1427,8,"Orthopaedic appliances, hearing aids, artificial parts of the body"
+1428,8,"Basketwork, wickerwork; brooms, paint rollers, etc"
+1429,8,"Small-wares and toilet articles, nes; sieves; tailors' dummies, etc"
+1430,8,"Manufactured goods, nes"
+1431,9,Postal packages not classified according to kind
+1432,9,"Special transactions, commodity not classified according to class"
+1433,9,"Animals, live, nes, (including zoo animals, pets, insects, etc)"
+1434,9,"Armoured fighting vehicles, war firearms, ammunition, parts, nes"
+1435,9,"Coin (other than gold coin), not being legal tender"
+1436,9,"Gold, non-monetary (excluding gold ores and concentrates)"
